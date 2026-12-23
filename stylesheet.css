@@ -26,6 +26,9 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline:2px solid var
 section { margin-bottom:32px; }
 .subtitle { color:var(--main-color); font-size:1.5rem; font-weight:500; line-height:1.3; margin:0 0 12px; }
 .research-section p { margin:0 0 12px; }
+.research-figure { margin:24px 0 0; text-align:center; }
+.research-figure img { display:block; width:100%; height:auto; margin:auto; }
+.research-figure figcaption { margin-top:10px; color:#6c6c6c; font-size:.85rem; }
 .bio-thrusts { padding-left:20px; margin:0 0 16px; }
 .bio-thrusts li { margin-bottom:6px; }
 .publication-heading { display:flex; align-items:baseline; flex-wrap:wrap; gap:10px; }
