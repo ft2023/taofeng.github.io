@@ -1,10 +1,10 @@
 # Tao Feng’s academic website
 
-A static academic homepage with a layout adapted from [Cheng Qian’s homepage](https://github.com/qiancheng0/qiancheng0.github.io/tree/home): a warm background, profile panel, news, research directions, and publication rows.
+A static academic homepage with a layout adapted from [Cheng Qian’s homepage](https://github.com/qiancheng0/qiancheng0.github.io/tree/home): a warm background, profile panel, research directions, and publication rows.
 
 ## Edit and preview
 
-- `index.html`: profile, news, and all 47 publication entries. Each entry includes its categories, year, selected status, and search text.
+- `index.html`: profile, research directions, and publication entries. Each entry includes its categories, year, selected status, and search text.
 - `stylesheet.css`: colors, layout, and responsive styles.
 - `publications.js`: selected/date/topic views and search. Without JavaScript, every publication remains visible.
 - `images/` and `data/`: existing photos, research figures, and documents.
@@ -15,7 +15,7 @@ The site uses relative asset paths, so it can be served from either a domain roo
 
 The earlier site credited [Jon Barron’s academic website](https://jonbarron.info/).
 
-Publication metadata and research directions follow the supplied October 2026 CV. Selected papers are accepted ICML, NeurIPS, and ICLR publications from the Ph.D. period (August 2024 onward), plus the ICLR 2024 paper on protein complex modelling. Preprints and earlier papers remain in the complete views.
+Research directions follow the December 2026 CV. Publication metadata follows the existing publication records. Selected papers are accepted ICML, NeurIPS, and ICLR publications from the Ph.D. period (August 2024 onward), plus the ICLR 2024 paper on protein complex modelling. Preprints and earlier papers remain in the complete views.
 
 ## Paper figures
 
